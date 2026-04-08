@@ -1,3 +1,5 @@
+"use strict";
+
 const { Appliance } = require('./index');
 
 function Fridge(name, productionYear, model, volume) {

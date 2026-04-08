@@ -1,3 +1,5 @@
+"use strict";
+
 const { TV } = require('./smart-home/appliances/tv');
 const { Dishwasher } = require('./smart-home/appliances/dishwasher');
 const { Lamp } = require('./smart-home/appliances/lamp');
@@ -24,6 +26,9 @@ async function main() {
 
     var ambulance = new Ambulance();
     smartHome.attachAmbulance(ambulance);
+
+    // newline
+    console.log("");
 
     smartHome.raiseTemperatureToDangerousLevel();
     smartHome.checkTemperature();

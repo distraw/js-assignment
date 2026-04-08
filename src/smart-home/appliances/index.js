@@ -1,3 +1,5 @@
+"use strict";
+
 function Appliance(name, productionYear, model) {
     var _name = name;
     var _productionYear = productionYear;

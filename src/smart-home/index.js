@@ -1,3 +1,5 @@
+"use strict";
+
 function SmartHome(name, area) {
     var _name = name;
     var _area = area;

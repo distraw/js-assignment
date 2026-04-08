@@ -1,3 +1,5 @@
+"use strict";
+
 const { Appliance } = require('./index');
 const { sleep } = require('../../utils');
 
@@ -45,6 +47,7 @@ Dishwasher.prototype.washDishes = async function(quantity) {
     }
 
     this.addToFullness(quantity);
+    console.log(`Dishwasher \'${name}\' started washing ${quantity} dishes...`);
 
     await sleep(5000);
 

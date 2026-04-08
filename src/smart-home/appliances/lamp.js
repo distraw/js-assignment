@@ -1,3 +1,5 @@
+"use strict";
+
 const { Appliance } = require('./index');
 
 function Lamp(name, productionYear, model, brightness) {

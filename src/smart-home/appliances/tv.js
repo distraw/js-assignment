@@ -1,3 +1,5 @@
+"use strict";
+
 const { Appliance } = require('./index');
 
 function TV(name, productionYear, model, size) {
